@@ -14,6 +14,10 @@ const String kaESheet = "$basePath$projectPath/e_sheet_icon.png";
 const String kaTaskApp = "$basePath$projectPath/task_app.png";
 const String kaShopApp = "$basePath$projectPath/shop_app.png";
 const String kaChitChatApp = "$basePath$projectPath/chitchat_logo.png";
+const String kaHealthMatters = "$basePath$projectPath/health_matters.png";
+const String kaAmstuck = "$basePath$projectPath/amstuck.png";
+const String kaDomCare = "$basePath$projectPath/domcare.png";
+const String kaManagEasy = "$basePath$projectPath/manageasy.png";
 
 /// my tools
 const String toolsPath = "/tools";

@@ -22,14 +22,14 @@ const String ksIntrovert = "an introvert";
 const String ksIm = "I'm";
 const String ksIntro = """
   Hi, I'm Mohamed Abdel Halim
-    - a passionate mobile developer
-    - a CS student from Tanta University
-    - a tech enthusiast
+    - a Flutter developer at Red Software
+    - building offline-first mobile and web apps
+    - growing into full-stack development
   """;
 const String ksSeeMyWork = "See my work";
 const String ksBrowseProjects = "Browse My Projects";
 const String ksWhatElse =
-    "What else? I have freelanced on several side projects.";
+    "What else? I build side projects and I am learning back-end development with Spring Boot.";
 const String ksSayHello = "Just say Hello to collaborate!";
 const String ksHome = "Home";
 const String ksAbout = "About";
@@ -161,16 +161,38 @@ final List<Activity> ksActivityList = [
 
 final List<Experience> ksExperiences = [
   Experience(
+    company: "Red Software",
+    position: "Flutter Developer",
+    responsibilities: [
+      "Build and ship client apps end to end with Flutter, FlutterFlow and React: DomCare, Health Matters, AMSTUCK, ManagEasy and Park My Whip",
+      "Architect offline-first apps for healthcare workflows with Supabase, PowerSync and Firebase",
+      "Design PostgreSQL schemas, row-level security, RPCs and Edge Functions",
+      "Integrate Stripe payments, push notifications and social sign-in",
+    ],
+    startDate: DateTime(2025, 9),
+    endDate: DateTime.now(),
+  ),
+  Experience(
+    company: "iSchool",
+    position: "Coding Instructor (Flutter)",
+    responsibilities: [
+      "Designed and delivered a curriculum for 50+ students covering Flutter, web fundamentals and game development",
+      "Ran hands-on labs, peer code reviews and weekly assessments",
+    ],
+    startDate: DateTime(2025, 3),
+    endDate: DateTime(2025, 8),
+  ),
+  Experience(
     company: "Deolang",
     position: "Flutter Developer (Intern)",
     responsibilities: [
-      "Developed and maintained mobile applications using Flutter",
-      "Worked on the development of ReBuy App",
-      "Using supabase for backend services",
-      "Make app responsive in different screens"
+      "Built cross-platform features for iOS and Android with responsive layouts and animations",
+      "Worked on the ReBuy app with Supabase back-end services",
+      "Wrote tests for edge cases and critical user paths",
+      "Automated CI/CD with GitHub Actions and Fastlane",
     ],
     startDate: DateTime(2025, 1),
-    endDate: DateTime.now(),
+    endDate: DateTime(2025, 3),
   ),
 ];
 
@@ -333,6 +355,245 @@ const String _ANDROID = 'Android';
 const String _IOS = 'Ios';
 
 final List<ShowcaseProject> ksShowcaseProjects = [
+  ShowcaseProject(
+    title: 'Health Matters',
+    image: kaHealthMatters,
+    shortDescription:
+        'A health community forum with badge-verified professionals, published on Google Play.',
+    description: """
+        Health Matters is a health community app where verified professionals and the public meet. Key features:
+          - Forum with threads, comments, search and moderation
+          - Directory of verified professionals and practices
+          - Invite-only reviews and subscriptions
+          - Push notifications, Google and Apple sign-in
+        """,
+    link: ProjectInfo(
+      icon: kiLink,
+      label: "Project Links",
+      contents: [
+        'Private repository (client work at Red Software)',
+      ],
+    ),
+    heroTag: 'healthMatters',
+    tags: ProjectInfo(
+      icon: kiTag,
+      label: 'Tags',
+      isTag: true,
+      contents: [
+        'app',
+        'flutter',
+        'healthcare',
+        'community',
+        'clean architecture',
+      ],
+    ),
+    tech: ProjectInfo(
+      icon: kiChip,
+      label: 'Tools & Technologies',
+      contents: [
+        'FLUTTER',
+        'BLoC',
+        'Supabase',
+        'OneSignal',
+        'Codemagic',
+      ],
+    ),
+    author: ProjectInfo(
+      icon: kiPerson,
+      label: 'Developer',
+      contents: [
+        _ME,
+      ],
+    ),
+    platform: ProjectInfo(
+      icon: kiLaptop,
+      label: 'Available Platforms',
+      contents: [
+        'Android',
+        'Ios',
+      ],
+    ),
+  ),
+  ShowcaseProject(
+    title: 'AMSTUCK Roadside Assistance',
+    image: kaAmstuck,
+    shortDescription:
+        'A UK roadside-assistance marketplace that ships as a web app and native mobile apps from one codebase.',
+    description: """
+        AMSTUCK connects drivers with vetted roadside partners across the UK. Key features:
+          - Booking and dispatch for customers, partners, fleet managers and admins
+          - Stripe Checkout settled by server-side webhooks
+          - KYC, disputes and warranty claims
+          - AI support assistant and tyre sidewall OCR
+        """,
+    link: ProjectInfo(
+      icon: kiLink,
+      label: "Project Links",
+      contents: [
+        'Private repository (client work at Red Software)',
+      ],
+    ),
+    heroTag: 'amstuck',
+    tags: ProjectInfo(
+      icon: kiTag,
+      label: 'Tags',
+      isTag: true,
+      contents: [
+        'web',
+        'marketplace',
+        'full-stack',
+        'payments',
+        'ai',
+      ],
+    ),
+    tech: ProjectInfo(
+      icon: kiChip,
+      label: 'Tools & Technologies',
+      contents: [
+        'React',
+        'TypeScript',
+        'Supabase',
+        'Stripe',
+        'Capacitor',
+        'Claude API',
+      ],
+    ),
+    author: ProjectInfo(
+      icon: kiPerson,
+      label: 'Developer',
+      contents: [
+        _ME,
+      ],
+    ),
+    platform: ProjectInfo(
+      icon: kiLaptop,
+      label: 'Available Platforms',
+      contents: [
+        'Web',
+        'Android',
+        'Ios',
+      ],
+    ),
+  ),
+  ShowcaseProject(
+    title: 'DomCare',
+    image: kaDomCare,
+    shortDescription:
+        'A domiciliary care platform: an offline-first carer app and an admin dashboard for rota scheduling.',
+    description: """
+        DomCare helps care providers plan visits and helps carers deliver them. Key features:
+          - Medication administration with NFC verification
+          - Background GPS tracking and SOS alerts
+          - Offline-first synchronization
+          - Rota scheduling with load balancing and conflict detection
+        """,
+    link: ProjectInfo(
+      icon: kiLink,
+      label: "Project Links",
+      contents: [
+        'Private repository (client work at Red Software)',
+      ],
+    ),
+    heroTag: 'domCare',
+    tags: ProjectInfo(
+      icon: kiTag,
+      label: 'Tags',
+      isTag: true,
+      contents: [
+        'app',
+        'flutter',
+        'healthcare',
+        'offline-first',
+        'dashboard',
+      ],
+    ),
+    tech: ProjectInfo(
+      icon: kiChip,
+      label: 'Tools & Technologies',
+      contents: [
+        'FLUTTER',
+        'PowerSync',
+        'Supabase',
+        'Firebase',
+      ],
+    ),
+    author: ProjectInfo(
+      icon: kiPerson,
+      label: 'Developer',
+      contents: [
+        _ME,
+      ],
+    ),
+    platform: ProjectInfo(
+      icon: kiLaptop,
+      label: 'Available Platforms',
+      contents: [
+        'Android',
+        'Ios',
+        'Web',
+      ],
+    ),
+  ),
+  ShowcaseProject(
+    title: 'ManagEasy',
+    image: kaManagEasy,
+    shortDescription:
+        'A community management platform on web and mobile with events, teams, store, chat and payments.',
+    description: """
+        ManagEasy lets communities run their events, teams and members in one place. Key features:
+          - Communities, events, teams and members
+          - Store, basket and Stripe Connect payments
+          - Chat and push notifications
+          - Web and mobile apps on one Firebase project
+        """,
+    link: ProjectInfo(
+      icon: kiLink,
+      label: "Project Links",
+      contents: [
+        'Private repository (client work at Red Software)',
+      ],
+    ),
+    heroTag: 'managEasy',
+    tags: ProjectInfo(
+      icon: kiTag,
+      label: 'Tags',
+      isTag: true,
+      contents: [
+        'app',
+        'web',
+        'flutter',
+        'community',
+        'payments',
+      ],
+    ),
+    tech: ProjectInfo(
+      icon: kiChip,
+      label: 'Tools & Technologies',
+      contents: [
+        'FLUTTER',
+        'Firebase',
+        'Cloud Functions',
+        'Stripe Connect',
+        'OneSignal',
+      ],
+    ),
+    author: ProjectInfo(
+      icon: kiPerson,
+      label: 'Developer',
+      contents: [
+        _ME,
+      ],
+    ),
+    platform: ProjectInfo(
+      icon: kiLaptop,
+      label: 'Available Platforms',
+      contents: [
+        'Web',
+        'Android',
+        'Ios',
+      ],
+    ),
+  ),
   ShowcaseProject(
     title: 'E-Sheet Attendance Management System',
     image: kaESheet,
